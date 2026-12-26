@@ -10,33 +10,297 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AccountRouteImport } from './routes/account'
+import { Route as AuthRouteImport } from './routes/auth'
+import { Route as BookMechanicRouteImport } from './routes/book-mechanic'
+import { Route as BookingsRouteImport } from './routes/bookings'
+import { Route as CartRouteImport } from './routes/cart'
+import { Route as CategoriesRouteImport } from './routes/categories'
+import { Route as CheckoutRouteImport } from './routes/checkout'
+import { Route as MyListingsRouteImport } from './routes/my-listings'
+import { Route as NotificationsRouteImport } from './routes/notifications'
+import { Route as OrdersRouteImport } from './routes/orders'
+import { Route as RequestsRouteImport } from './routes/requests'
+import { Route as SearchRouteImport } from './routes/search'
+import { Route as SellPartRouteImport } from './routes/sell-part'
+import { Route as SellersRouteImport } from './routes/sellers'
+import { Route as SettingsRouteImport } from './routes/settings'
+import { Route as VehiclesRouteImport } from './routes/vehicles'
+import { Route as ProductIdRouteImport } from './routes/product.$id'
+import { Route as RequestIdRouteImport } from './routes/request.$id'
+import { Route as SellerNameRouteImport } from './routes/seller.$name'
+import { Route as WorkspaceRoleSectionRouteImport } from './routes/workspace.$role.$section'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AccountRoute = AccountRouteImport.update({
+  id: '/account',
+  path: '/account',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BookMechanicRoute = BookMechanicRouteImport.update({
+  id: '/book-mechanic',
+  path: '/book-mechanic',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BookingsRoute = BookingsRouteImport.update({
+  id: '/bookings',
+  path: '/bookings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CartRoute = CartRouteImport.update({
+  id: '/cart',
+  path: '/cart',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CategoriesRoute = CategoriesRouteImport.update({
+  id: '/categories',
+  path: '/categories',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CheckoutRoute = CheckoutRouteImport.update({
+  id: '/checkout',
+  path: '/checkout',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MyListingsRoute = MyListingsRouteImport.update({
+  id: '/my-listings',
+  path: '/my-listings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NotificationsRoute = NotificationsRouteImport.update({
+  id: '/notifications',
+  path: '/notifications',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OrdersRoute = OrdersRouteImport.update({
+  id: '/orders',
+  path: '/orders',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RequestsRoute = RequestsRouteImport.update({
+  id: '/requests',
+  path: '/requests',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SearchRoute = SearchRouteImport.update({
+  id: '/search',
+  path: '/search',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SellPartRoute = SellPartRouteImport.update({
+  id: '/sell-part',
+  path: '/sell-part',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SellersRoute = SellersRouteImport.update({
+  id: '/sellers',
+  path: '/sellers',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SettingsRoute = SettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VehiclesRoute = VehiclesRouteImport.update({
+  id: '/vehicles',
+  path: '/vehicles',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProductIdRoute = ProductIdRouteImport.update({
+  id: '/product/$id',
+  path: '/product/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RequestIdRoute = RequestIdRouteImport.update({
+  id: '/request/$id',
+  path: '/request/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SellerNameRoute = SellerNameRouteImport.update({
+  id: '/seller/$name',
+  path: '/seller/$name',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorkspaceRoleSectionRoute = WorkspaceRoleSectionRouteImport.update({
+  id: '/workspace/$role/$section',
+  path: '/workspace/$role/$section',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/account': typeof AccountRoute
+  '/auth': typeof AuthRoute
+  '/book-mechanic': typeof BookMechanicRoute
+  '/bookings': typeof BookingsRoute
+  '/cart': typeof CartRoute
+  '/categories': typeof CategoriesRoute
+  '/checkout': typeof CheckoutRoute
+  '/my-listings': typeof MyListingsRoute
+  '/notifications': typeof NotificationsRoute
+  '/orders': typeof OrdersRoute
+  '/requests': typeof RequestsRoute
+  '/search': typeof SearchRoute
+  '/sell-part': typeof SellPartRoute
+  '/sellers': typeof SellersRoute
+  '/settings': typeof SettingsRoute
+  '/vehicles': typeof VehiclesRoute
+  '/product/$id': typeof ProductIdRoute
+  '/request/$id': typeof RequestIdRoute
+  '/seller/$name': typeof SellerNameRoute
+  '/workspace/$role/$section': typeof WorkspaceRoleSectionRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/account': typeof AccountRoute
+  '/auth': typeof AuthRoute
+  '/book-mechanic': typeof BookMechanicRoute
+  '/bookings': typeof BookingsRoute
+  '/cart': typeof CartRoute
+  '/categories': typeof CategoriesRoute
+  '/checkout': typeof CheckoutRoute
+  '/my-listings': typeof MyListingsRoute
+  '/notifications': typeof NotificationsRoute
+  '/orders': typeof OrdersRoute
+  '/requests': typeof RequestsRoute
+  '/search': typeof SearchRoute
+  '/sell-part': typeof SellPartRoute
+  '/sellers': typeof SellersRoute
+  '/settings': typeof SettingsRoute
+  '/vehicles': typeof VehiclesRoute
+  '/product/$id': typeof ProductIdRoute
+  '/request/$id': typeof RequestIdRoute
+  '/seller/$name': typeof SellerNameRoute
+  '/workspace/$role/$section': typeof WorkspaceRoleSectionRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/account': typeof AccountRoute
+  '/auth': typeof AuthRoute
+  '/book-mechanic': typeof BookMechanicRoute
+  '/bookings': typeof BookingsRoute
+  '/cart': typeof CartRoute
+  '/categories': typeof CategoriesRoute
+  '/checkout': typeof CheckoutRoute
+  '/my-listings': typeof MyListingsRoute
+  '/notifications': typeof NotificationsRoute
+  '/orders': typeof OrdersRoute
+  '/requests': typeof RequestsRoute
+  '/search': typeof SearchRoute
+  '/sell-part': typeof SellPartRoute
+  '/sellers': typeof SellersRoute
+  '/settings': typeof SettingsRoute
+  '/vehicles': typeof VehiclesRoute
+  '/product/$id': typeof ProductIdRoute
+  '/request/$id': typeof RequestIdRoute
+  '/seller/$name': typeof SellerNameRoute
+  '/workspace/$role/$section': typeof WorkspaceRoleSectionRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/account'
+    | '/auth'
+    | '/book-mechanic'
+    | '/bookings'
+    | '/cart'
+    | '/categories'
+    | '/checkout'
+    | '/my-listings'
+    | '/notifications'
+    | '/orders'
+    | '/requests'
+    | '/search'
+    | '/sell-part'
+    | '/sellers'
+    | '/settings'
+    | '/vehicles'
+    | '/product/$id'
+    | '/request/$id'
+    | '/seller/$name'
+    | '/workspace/$role/$section'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/account'
+    | '/auth'
+    | '/book-mechanic'
+    | '/bookings'
+    | '/cart'
+    | '/categories'
+    | '/checkout'
+    | '/my-listings'
+    | '/notifications'
+    | '/orders'
+    | '/requests'
+    | '/search'
+    | '/sell-part'
+    | '/sellers'
+    | '/settings'
+    | '/vehicles'
+    | '/product/$id'
+    | '/request/$id'
+    | '/seller/$name'
+    | '/workspace/$role/$section'
+  id:
+    | '__root__'
+    | '/'
+    | '/account'
+    | '/auth'
+    | '/book-mechanic'
+    | '/bookings'
+    | '/cart'
+    | '/categories'
+    | '/checkout'
+    | '/my-listings'
+    | '/notifications'
+    | '/orders'
+    | '/requests'
+    | '/search'
+    | '/sell-part'
+    | '/sellers'
+    | '/settings'
+    | '/vehicles'
+    | '/product/$id'
+    | '/request/$id'
+    | '/seller/$name'
+    | '/workspace/$role/$section'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AccountRoute: typeof AccountRoute
+  AuthRoute: typeof AuthRoute
+  BookMechanicRoute: typeof BookMechanicRoute
+  BookingsRoute: typeof BookingsRoute
+  CartRoute: typeof CartRoute
+  CategoriesRoute: typeof CategoriesRoute
+  CheckoutRoute: typeof CheckoutRoute
+  MyListingsRoute: typeof MyListingsRoute
+  NotificationsRoute: typeof NotificationsRoute
+  OrdersRoute: typeof OrdersRoute
+  RequestsRoute: typeof RequestsRoute
+  SearchRoute: typeof SearchRoute
+  SellPartRoute: typeof SellPartRoute
+  SellersRoute: typeof SellersRoute
+  SettingsRoute: typeof SettingsRoute
+  VehiclesRoute: typeof VehiclesRoute
+  ProductIdRoute: typeof ProductIdRoute
+  RequestIdRoute: typeof RequestIdRoute
+  SellerNameRoute: typeof SellerNameRoute
+  WorkspaceRoleSectionRoute: typeof WorkspaceRoleSectionRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +312,171 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/account': {
+      id: '/account'
+      path: '/account'
+      fullPath: '/account'
+      preLoaderRoute: typeof AccountRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/book-mechanic': {
+      id: '/book-mechanic'
+      path: '/book-mechanic'
+      fullPath: '/book-mechanic'
+      preLoaderRoute: typeof BookMechanicRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/bookings': {
+      id: '/bookings'
+      path: '/bookings'
+      fullPath: '/bookings'
+      preLoaderRoute: typeof BookingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cart': {
+      id: '/cart'
+      path: '/cart'
+      fullPath: '/cart'
+      preLoaderRoute: typeof CartRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/categories': {
+      id: '/categories'
+      path: '/categories'
+      fullPath: '/categories'
+      preLoaderRoute: typeof CategoriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/checkout': {
+      id: '/checkout'
+      path: '/checkout'
+      fullPath: '/checkout'
+      preLoaderRoute: typeof CheckoutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/my-listings': {
+      id: '/my-listings'
+      path: '/my-listings'
+      fullPath: '/my-listings'
+      preLoaderRoute: typeof MyListingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/notifications': {
+      id: '/notifications'
+      path: '/notifications'
+      fullPath: '/notifications'
+      preLoaderRoute: typeof NotificationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/orders': {
+      id: '/orders'
+      path: '/orders'
+      fullPath: '/orders'
+      preLoaderRoute: typeof OrdersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/requests': {
+      id: '/requests'
+      path: '/requests'
+      fullPath: '/requests'
+      preLoaderRoute: typeof RequestsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/search': {
+      id: '/search'
+      path: '/search'
+      fullPath: '/search'
+      preLoaderRoute: typeof SearchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sell-part': {
+      id: '/sell-part'
+      path: '/sell-part'
+      fullPath: '/sell-part'
+      preLoaderRoute: typeof SellPartRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sellers': {
+      id: '/sellers'
+      path: '/sellers'
+      fullPath: '/sellers'
+      preLoaderRoute: typeof SellersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/settings': {
+      id: '/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof SettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vehicles': {
+      id: '/vehicles'
+      path: '/vehicles'
+      fullPath: '/vehicles'
+      preLoaderRoute: typeof VehiclesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/product/$id': {
+      id: '/product/$id'
+      path: '/product/$id'
+      fullPath: '/product/$id'
+      preLoaderRoute: typeof ProductIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/request/$id': {
+      id: '/request/$id'
+      path: '/request/$id'
+      fullPath: '/request/$id'
+      preLoaderRoute: typeof RequestIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/seller/$name': {
+      id: '/seller/$name'
+      path: '/seller/$name'
+      fullPath: '/seller/$name'
+      preLoaderRoute: typeof SellerNameRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/workspace/$role/$section': {
+      id: '/workspace/$role/$section'
+      path: '/workspace/$role/$section'
+      fullPath: '/workspace/$role/$section'
+      preLoaderRoute: typeof WorkspaceRoleSectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AccountRoute: AccountRoute,
+  AuthRoute: AuthRoute,
+  BookMechanicRoute: BookMechanicRoute,
+  BookingsRoute: BookingsRoute,
+  CartRoute: CartRoute,
+  CategoriesRoute: CategoriesRoute,
+  CheckoutRoute: CheckoutRoute,
+  MyListingsRoute: MyListingsRoute,
+  NotificationsRoute: NotificationsRoute,
+  OrdersRoute: OrdersRoute,
+  RequestsRoute: RequestsRoute,
+  SearchRoute: SearchRoute,
+  SellPartRoute: SellPartRoute,
+  SellersRoute: SellersRoute,
+  SettingsRoute: SettingsRoute,
+  VehiclesRoute: VehiclesRoute,
+  ProductIdRoute: ProductIdRoute,
+  RequestIdRoute: RequestIdRoute,
+  SellerNameRoute: SellerNameRoute,
+  WorkspaceRoleSectionRoute: WorkspaceRoleSectionRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

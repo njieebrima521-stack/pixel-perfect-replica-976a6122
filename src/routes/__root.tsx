@@ -9,6 +9,10 @@ import {
   type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
+import { DemoProvider } from "../features/marketplace/store";
+import { Shell } from "../features/marketplace/shell";
+import { Toaster } from "sonner";
+import "@fontsource-variable/plus-jakarta-sans/wght.css";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -81,11 +85,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "DEPANEH — The right part. The right place." },
+      {
+        name: "description",
+        content: "Find automotive spare parts and mechanical assistance in The Gambia.",
+      },
+      { name: "author", content: "DEPANEH" },
+      { property: "og:title", content: "DEPANEH — The right part. The right place." },
+      {
+        property: "og:description",
+        content: "Spare parts from dealers and individual sellers in The Gambia.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
@@ -95,7 +105,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
     ],
   }),
   shellComponent: RootShell,
@@ -124,7 +134,12 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <Outlet />
+      <DemoProvider>
+        <Shell>
+          <Outlet />
+        </Shell>
+        <Toaster theme="light" position="top-center" />
+      </DemoProvider>
     </QueryClientProvider>
   );
 }

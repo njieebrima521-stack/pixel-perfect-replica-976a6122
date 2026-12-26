@@ -1,0 +1,19 @@
+{
+  "source": "uploaded code archive",
+  "capabilities": [
+    {
+      "capability": "TanStack frontend, routes, assets and browser demo state",
+      "source": "archive",
+      "outcome": "preserve",
+      "status": "in_progress",
+      "next_action": "Import and verify improvements"
+    },
+    {
+      "capability": "Production authentication, payments and remote data",
+      "source": "none detected",
+      "outcome": "not introduced per brief",
+      "status": "frontend_only",
+      "next_action": "None requested"
+    }
+  ]
+}
